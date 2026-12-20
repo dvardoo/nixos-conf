@@ -45,6 +45,7 @@
       wget
       nix-search-cli
       virt-viewer
+      gnome-boxes
       ansible
       scrcpy
       #alacritty
