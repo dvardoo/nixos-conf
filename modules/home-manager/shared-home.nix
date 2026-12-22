@@ -41,6 +41,7 @@
       gobuster
       binwalk
       yara
+      cvemap
 
       # Tools
       bat
