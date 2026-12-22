@@ -31,7 +31,7 @@
       veracrypt
       yubikey-manager
 
-      # Tools
+      # CTF/SEC
       hashcat
       seclists
       hcxtools
@@ -41,6 +41,8 @@
       gobuster
       binwalk
       yara
+
+      # Tools
       bat
       wget
       nix-search-cli
@@ -49,23 +51,27 @@
       ansible
       scrcpy
       #alacritty
-      nextcloud-client
       wireguard-tools
       kitty
       tmux
       flameshot
-      vlc
-      onionshare-gui
-      drawio
-      magic-wormhole
-      papers
       pdfgrep
       caligula
       localsend
       unrar
+      onionshare-gui
+      magic-wormhole
+
+      # Media
       #obsidian
       texmaker
       texliveFull
+      nextcloud-client
+      papers
+      drawio
+      jellyfin-desktop
+      finamp
+      vlc
 
       # Communication
       discord
@@ -77,10 +83,6 @@
       #lutris check up
       #heroiclauncher check up
       #somekindofminecraft launcher ?
-
-      # Entertainment
-      jellyfin-desktop
-      finamp
     ];
 
     sessionVariables = {
