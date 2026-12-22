@@ -8,7 +8,7 @@
       ../../modules/shared/system/user.nix
       ../../modules/shared/system/shell.nix
       ../../modules/shared/system/common.nix
-      ../../modules/shared/system/gc.nix
+      ../../modules/shared/system/nh.nix
 
       # Services
       ../../modules/shared/services/ssh.nix
