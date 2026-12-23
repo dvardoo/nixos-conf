@@ -42,6 +42,7 @@
       binwalk
       yara
       cvemap
+      kernel-hardening-checker
 
       # Tools
       bat
