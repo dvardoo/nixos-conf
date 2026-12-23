@@ -74,6 +74,8 @@
       drawio
       jellyfin-desktop
       finamp
+      yt-dlp
+      svtplay-dl
       vlc
 
       # Communication
