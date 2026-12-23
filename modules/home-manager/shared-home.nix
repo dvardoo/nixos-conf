@@ -61,6 +61,7 @@
       caligula
       localsend
       unrar
+      ouch
       onionshare-gui
       magic-wormhole
 
