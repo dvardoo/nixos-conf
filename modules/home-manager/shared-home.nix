@@ -30,8 +30,6 @@
       authenticator
       veracrypt
       yubikey-manager
-
-      # CTF/SEC
       hashcat
       seclists
       hcxtools
@@ -44,34 +42,40 @@
       cvemap
       kernel-hardening-checker
 
-      # Tools
+      # Networking
+      wireguard-tools
+
+      # Virtualization
+      virt-viewer
+      gnome-boxes
+
+      # CLI tools
       bat
       wget
       nix-search-cli
-      virt-viewer
-      gnome-boxes
       ansible
-      scrcpy
-      #alacritty
-      wireguard-tools
-      kitty
       tmux
-      flameshot
       pdfgrep
       caligula
-      localsend
       unrar
       ouch
-      onionshare-gui
       magic-wormhole
 
-      # Media
-      #obsidian
+      # GUI tools
+      onionshare-gui
+      flameshot
+      gnome-network-displays
+      localsend
+      scrcpy
+
+      # Documents
       texmaker
       texliveFull
       nextcloud-client
       papers
       drawio
+
+      # Media
       jellyfin-desktop
       finamp
       yt-dlp
