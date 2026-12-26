@@ -1,6 +1,10 @@
 # Intro
 
 ## Getting started
+
+### Why NixOS?
+
+
 ### Structure
 ```bash
 nixos-conf/
@@ -22,6 +26,11 @@ nixos-conf/
 │   └── standalone
 └── profiles
 ```
+- `/hosts/hostname/configurations.nix`: Imports a profile from `profiles/`. Also makes it possible for each machine to have unique settings.
+- `/profiles/[default|default-lite|default-server]`: Imports different configs from `modules/` to make a core configuration.
+- `/hosts/hostname/home.nix`: Imports a shared user configuration, which can be split in the future for different user profiles. Also makes it possible for each machine to have unique settings.
+
+- The idea behind this is that I want to manage multiple machines where each machine can share settings, but also have overrides contained in their `hosts/` directory. Whether if it's system configuration, or user configuration with home-manager. 
 ### New host
 1. Install a new machine
 2. Install git on the new machine in `nix-shell -p git`
