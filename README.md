@@ -1,9 +1,12 @@
 # Intro
 
+## Why NixOS?
+- I'm tired of managing multiple machines that all share some flaws:
+  - Configuration drift. I've tried documentating all steps, scripting and ansible. But since my discipline is lacking this always becomes stale over time.
+  - Dependency hell. Sooner or later all my apt/dnf/pip installs bites me in the ass. 
+  - Broken upgrades. If it's not the dependency parts, somehow a upgrade every now and then will brick the server, or fail halfway through and leave the system in an unusable state. Nix has atomic upgrades with rollbacks if it goes sideways.
+ 
 ## Getting started
-
-### Why NixOS?
-
 
 ### Structure
 ```bash
