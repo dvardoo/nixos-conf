@@ -1,7 +1,27 @@
 # Intro
 
 ## Getting started
-
+### Structure
+```bash
+nixos-conf/
+├── assets 
+│   └── kanagawa
+├── hosts 
+│   ├── gamestation
+│   ├── gui-test
+│   ├── ideapad
+│   ├── server-test
+│   ├── thinkpad
+│   └── workstation
+├── modules
+│   ├── home-manager
+│   ├── shared
+│   │   ├── services
+│   │   ├── system
+│   │   └── ui
+│   └── standalone
+└── profiles
+```
 ### New host
 1. Install a new machine
 2. Install git on the new machine in `nix-shell -p git`
@@ -23,7 +43,7 @@ sudo nixos-rebuild switch --flake .#$newhostname
 - [x] Add jovian-NixOS
 - [ ] Add a server host with some services
 - [ ] Migrate services from old hosts
-- [ ] Add a managed, easy host for friends/family
+- [x] Add a managed, easy host for friends/family
 - [x] Fix autoupgrade 
 - [x] Fix auto collect garbage
 - [ ] Explore home-manager
