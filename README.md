@@ -35,16 +35,17 @@ nixos-conf/
 
 - The idea behind this is that I want to manage multiple machines where each machine can share settings, but also have overrides contained in their `hosts/` directory. Whether if it's system configuration, or user configuration with home-manager. 
 
-#### Profile assignments
+#### Hosts
 
-| Host | NixOS profile | Home Manager profile | Comment |
-|------|---------------|----------------------|---------|
-| workstation | default.nix | shared-home.nix | Main machine, dual-boot |
-| gamestation | none | none | Main machine, dual-boot. Jovian-nixOS for console experience |
-| thinkpad | default.nix | shared-home.nix | Mobile use |
-| server-test | default-server.nix | none | Testing grounds for future servers |
-| gui-test | default-lite.nix | none | Testing grounds for hosts managed for friends/family |
-| ideapad | default-lite.nix | none | Managed for family |
+| Host | NixOS profile | Home Manager profile | nixpkgs input | Comment |
+|------|---------------|----------------------|-----------------|---------|
+| workstation | default.nix | shared-home.nix | unstable | Main machine, dual-boot |
+| gamestation | none | none | unstable | Main machine, dual-boot. Jovian-nixOS for console experience |
+| thinkpad | default.nix | shared-home.nix | unstable | Mobile use |
+| server-test | default-server.nix | none | stable | Testing grounds for future servers |
+| gui-test | default-lite.nix | none | stable | Testing grounds for hosts managed for friends/family |
+| ideapad | default-lite.nix | none | stable | Managed for family |
+
 
 ### New host
 1. Install a new machine
