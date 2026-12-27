@@ -7,12 +7,15 @@
     defaultNetwork.settings.dns_enabled = true;
   };
 
-  virtualisation.containers.registries.settings = [
-    "lscr.io"
-    "ghcr.io"
-    "docker.io"
-    "mirror.gcr.io"
-  ];
+  virtualisation.containers.registries.settings = {
+    unqualified-search-registries = [
+      "lscr.io"
+      "ghcr.io"
+      "docker.io"
+      "mirror.gcr.io"
+    ];
+  };
+
 
   environment.systemPackages = [ pkgs.podman-compose ];
 
