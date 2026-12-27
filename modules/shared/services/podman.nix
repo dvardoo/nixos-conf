@@ -7,6 +7,13 @@
     defaultNetwork.settings.dns_enabled = true;
   };
 
+  virtualisation.containers.registries.search = [
+    "lscr.io"
+    "ghcr.io"
+    "docker.io"
+    "mirror.gcr.io"
+  ];
+
   environment.systemPackages = [ pkgs.podman-compose ];
 
   users.users.containers = {
