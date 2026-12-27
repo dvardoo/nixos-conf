@@ -7,7 +7,7 @@
     defaultNetwork.settings.dns_enabled = true;
   };
 
-  virtualisation.containers.registries.search = [
+  virtualisation.containers.registries.settings = [
     "lscr.io"
     "ghcr.io"
     "docker.io"
