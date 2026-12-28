@@ -45,8 +45,7 @@
     };
   };
 
-  boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = lib.mkDefault 1024;
-
+  #boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = lib.mkDefault 1024;
   # --- Privileged ports for rootless containers ---
   # Rootless containers can only bind ports at or above this value.
   # The default of 1024 is kept here. To allow a lower port on one host,
