@@ -52,4 +52,9 @@
   # The default of 1024 is kept here. To allow a lower port on one host,
   # override it in that host's configuration.nix, for example:
   #   boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = 80;
+
+  # For reverse-proxy
+  boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = 80;
+  networking.firewall.allowedTCPPorts = [ 80 443 ];
+  networking.firewall.allowedUDPPorts = [ 443 ];
 }
