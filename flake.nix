@@ -80,6 +80,18 @@
       ];
     };
 
+    # monitor
+    nixosConfigurations.monitor = nixpkgs-stable.lib.nixosSystem {
+      specialArgs = {inherit inputs; };
+      modules = [
+        ./hosts/monitor/configuration.nix
+        #inputs.home-manager-stable.nixosModules.default
+        #{
+        #  home-manager.users.dvardo = import ./hosts/monitor/home.nix;
+        #}
+      ];
+    };
+
     # Game console
     nixosConfigurations.gamestation = nixpkgs-unstable.lib.nixosSystem {
       specialArgs = { inherit inputs; };
