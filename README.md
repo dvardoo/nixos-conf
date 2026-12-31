@@ -43,6 +43,7 @@ nixos-conf/
 | gamestation | none | none | unstable | Main machine, dual-boot. Jovian-nixOS for console experience |
 | thinkpad | default.nix | shared-home.nix | unstable | Mobile use |
 | server-test | default-server.nix | none | stable | Testing grounds for future servers |
+| monitor | default-server.nix | none | stable | Monitoring other hosts |
 | gui-test | default-lite.nix | none | stable | Testing grounds for hosts managed for friends/family |
 | ideapad | default-lite.nix | none | stable | Managed for family |
 
