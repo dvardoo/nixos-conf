@@ -14,16 +14,8 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/mapper/luks-62d3fc29-864a-49c6-a3f2-51fb21192a4f";
+    { device = "/dev/disk/by-uuid/5f3d43e9-94aa-4ea6-8003-615b0852c27c";
       fsType = "ext4";
-    };
-
-  boot.initrd.luks.devices."luks-62d3fc29-864a-49c6-a3f2-51fb21192a4f".device = "/dev/disk/by-uuid/62d3fc29-864a-49c6-a3f2-51fb21192a4f";
-
-  fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/616C-4423";
-      fsType = "vfat";
-      options = [ "fmask=0077" "dmask=0077" ];
     };
 
   swapDevices = [ ];
